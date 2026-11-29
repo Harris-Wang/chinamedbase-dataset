@@ -13,3 +13,4 @@ First published snapshot.
 Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-11-29). ChinaMedBase, 2026-11-29. https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 Machine-readable citation: https://chinamedbase.com/datasets/CITATION.cff
+Repository: https://github.com/Harris-Wang/chinamedbase-dataset
