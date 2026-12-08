@@ -6,10 +6,12 @@ This repository exists so that a figure quoted in 2026 can still be checked in 2
 
 ## Current version
 
-- **v2026-11-29** — snapped 2026-11-29, 127 hospitals.
-- Data: [`chinamedbase-hospitals-v2026-11-29.csv`](chinamedbase-hospitals-v2026-11-29.csv)
+- **v2026-12-08** — snapped 2026-12-08, 128 hospitals.
+- Data: [`chinamedbase-hospitals-v2026-12-08.csv`](chinamedbase-hospitals-v2026-12-08.csv)
 - Machine-readable citation: [`CITATION.cff`](CITATION.cff)
 - What changed: [`CHANGES.md`](CHANGES.md)
+
+The previous snapshot, [`chinamedbase-hospitals-v2026-11-29.csv`](chinamedbase-hospitals-v2026-11-29.csv) (127 hospitals), is kept unchanged and remains citable under its own version number.
 
 ## What each row contains
 
@@ -29,7 +31,7 @@ The counts reproduce publicly published information. Facts are not licensed by C
 
 ## How to cite
 
-> ChinaMedBase. "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-11-29)." https://chinamedbase.com/data (accessed YYYY-MM-DD).
+> ChinaMedBase. "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-08)." https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 GitHub reads `CITATION.cff`, so the **Cite this repository** button produces the same citation.
 
