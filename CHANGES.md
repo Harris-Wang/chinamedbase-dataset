@@ -1,6 +1,6 @@
 # Dataset change log
 
-## v2026-12-08 — 2026-12-08
+## v2026-12-12 — 2026-12-08
 
 - 128 hospital rows, one per hospital in the catalogue at the snapshot date.
 - Added Beijing United Family Hospital (JCI-accredited private international hospital, Jiangtai Road main campus). Its JCI grade is the hospital's own current statement, recorded `verified: false`; no dated certificate for that campus was read.
@@ -17,7 +17,7 @@ First published snapshot.
 - An empty international-department source means either that no source was recorded for the finding or that the finding itself could not be verified. The `international_department` column carries the distinction: `yes`, `no`, `unverified`.
 - No clinical outcomes, no prices and no quality rankings are in this file. Those live on their own pages with their own sources.
 
-Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-08). ChinaMedBase, 2026-12-08. https://chinamedbase.com/data (accessed YYYY-MM-DD).
+Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-12). ChinaMedBase, 2026-12-08. https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 Machine-readable citation: https://chinamedbase.com/datasets/CITATION.cff
 Repository: https://github.com/Harris-Wang/chinamedbase-dataset
