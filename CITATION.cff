@@ -2,25 +2,27 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China"
 type: dataset
-version: v2026-12-12
-date-released: 2026-12-08
+version: v2026-12-12b
+date-released: 2026-12-12
 url: https://chinamedbase.com/data
 repository-code: https://github.com/Harris-Wang/chinamedbase-dataset
 authors:
   - name: "ChinaMedBase"
-abstract: "One row per hospital in the ChinaMedBase catalogue: city, administrative grade, whether a named international department was found on an official page, the page and date the finding rests on, and the completeness of the record. record_completeness is not a clinical quality score."
+abstract: "One row per hospital in the ChinaMedBase catalogue: city, administrative grade, whether a named international department was found on an official page, the accreditation a hospital claims and whether any registry currently lists it, the page and date each finding rests on, and the completeness of the record. record_completeness is not a clinical quality score."
 keywords:
   - China
   - hospitals
   - Grade III-A
   - JCI
   - international patients
+  - accreditation
+  - international department
 preferred-citation:
   type: dataset
   authors:
     - name: "ChinaMedBase"
   title: "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China"
-  version: v2026-12-12
-  date: 2026-12-08
+  version: v2026-12-12b
+  date: 2026-12-12
   url: https://chinamedbase.com/data
-  data-url: https://chinamedbase.com/datasets/chinamedbase-hospitals-v2026-12-12.csv
+  data-url: https://chinamedbase.com/datasets/chinamedbase-hospitals-v2026-12-12b.csv
