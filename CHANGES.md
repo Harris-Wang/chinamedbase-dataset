@@ -1,5 +1,14 @@
 # Dataset change log
 
+## v2026-12-20b — 2026-12-20
+
+- 138 hospital rows. No hospital was added or removed in this revision.
+- Second batch of the flagship content upgrade: five Shanghai hospitals had their profiles rebuilt from their own pages — Changhai Hospital (Naval Medical University First Affiliated Hospital), Shanghai Sixth People's Hospital, Xinhua Hospital, Shanghai General Hospital and Fudan University Shanghai Cancer Center.
+- `departments_catalogued` moves for four of the five: Shanghai Sixth People's Hospital 1 → 12, Xinhua Hospital 1 → 11, Shanghai General Hospital 3 → 14, Fudan University Shanghai Cancer Center 2 → 13. Changhai Hospital stays at 43 (11 key departments rewritten from placeholder text). The site-wide department total moves 3,184 → 3,227.
+- The `international_department` finding moves for two hospitals, both to `yes`: Shanghai General Hospital (`unverified` → `yes`; its 国际医疗保健中心 IMCC has its own page on the hospital's site) and Shanghai Sixth People's Hospital (`no` → `yes`; the hospital's out-patient building floor directory names IMC国际医疗部（含特需门诊）). The finding set moves from 57 yes / 54 no / 27 unverified to 59 yes / 53 no / 26 unverified.
+- No other column changes: identity, grade, accreditation claim, clinician counts and record completeness are the same as v2026-12-20.
+- Every earlier file keeps its name and its contents. A frozen snapshot is not rewritten when the catalogue grows: cite the version you read.
+
 ## v2026-12-20 — 2026-12-20
 
 - 138 hospital rows. No hospital was added or removed in this revision.
@@ -42,7 +51,7 @@ First published snapshot.
 - An empty international-department source means either that no source was recorded for the finding or that the finding itself could not be verified. The `international_department` column carries the distinction: `yes`, `no`, `unverified`.
 - No clinical outcomes, no prices and no quality rankings are in this file. Those live on their own pages with their own sources.
 
-Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-20). ChinaMedBase, 2026-12-20. https://chinamedbase.com/data (accessed YYYY-MM-DD).
+Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-20b). ChinaMedBase, 2026-12-20. https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 Machine-readable citation: https://chinamedbase.com/datasets/CITATION.cff
 Repository: https://github.com/Harris-Wang/chinamedbase-dataset
