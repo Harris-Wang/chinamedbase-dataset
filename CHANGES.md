@@ -1,5 +1,13 @@
 # Dataset change log
 
+## v2026-12-20 — 2026-12-20
+
+- 138 hospital rows. No hospital was added or removed in this revision.
+- First batch of the flagship content upgrade: four Beijing teaching hospitals had their profiles rebuilt from their own pages — Beijing Tiantan, Beijing Jishuitan, Fuwai and Peking University First Hospital.
+- `departments_catalogued` moves for three of them: Beijing Tiantan 3 → 21, Beijing Jishuitan 4 → 16, Peking University First Hospital 1 → 10. Fuwai is unchanged at 3. The site-wide department total moves 3,145 → 3,184.
+- No other column changes: identity, grade, international-department finding, accreditation claim, clinician counts and record completeness are the same as v2026-12-16.
+- Every earlier file keeps its name and its contents. A frozen snapshot is not rewritten when the catalogue grows: cite the version you read.
+
 ## v2026-12-16 — 2026-12-16
 
 - 138 hospital rows. No hospital was added or removed in this revision.
@@ -34,7 +42,7 @@ First published snapshot.
 - An empty international-department source means either that no source was recorded for the finding or that the finding itself could not be verified. The `international_department` column carries the distinction: `yes`, `no`, `unverified`.
 - No clinical outcomes, no prices and no quality rankings are in this file. Those live on their own pages with their own sources.
 
-Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-16). ChinaMedBase, 2026-12-16. https://chinamedbase.com/data (accessed YYYY-MM-DD).
+Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-20). ChinaMedBase, 2026-12-20. https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 Machine-readable citation: https://chinamedbase.com/datasets/CITATION.cff
 Repository: https://github.com/Harris-Wang/chinamedbase-dataset
