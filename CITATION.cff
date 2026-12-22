@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China"
 type: dataset
-version: v2026-12-20b
-date-released: 2026-12-20
+version: v2026-12-22
+date-released: 2026-12-22
 url: https://chinamedbase.com/data
 repository-code: https://github.com/Harris-Wang/chinamedbase-dataset
 authors:
@@ -22,7 +22,7 @@ preferred-citation:
   authors:
     - name: "ChinaMedBase"
   title: "ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China"
-  version: v2026-12-20b
-  date: 2026-12-20
+  version: v2026-12-22
+  date: 2026-12-22
   url: https://chinamedbase.com/data
-  data-url: https://chinamedbase.com/datasets/chinamedbase-hospitals-v2026-12-20b.csv
+  data-url: https://chinamedbase.com/datasets/chinamedbase-hospitals-v2026-12-22.csv

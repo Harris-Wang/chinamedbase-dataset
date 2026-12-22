@@ -1,5 +1,14 @@
 # Dataset change log
 
+## v2026-12-22 — 2026-12-22
+
+- 138 hospital rows. No hospital was added or removed in this revision.
+- Third batch of the flagship content upgrade: five Guangzhou and Shenzhen hospitals had their profiles rebuilt from their own pages — Guangdong Provincial People's Hospital, the Third Affiliated Hospital of Sun Yat-sen University, Shenzhen Second People's Hospital, Shenzhen People's Hospital and Peking University Shenzhen Hospital.
+- `departments_catalogued` moves for all five: Guangdong Provincial People's Hospital 2 → 16, Third Affiliated Hospital of Sun Yat-sen University 4 → 20, Shenzhen Second People's Hospital 2 → 14, Shenzhen People's Hospital 2 → 14, Peking University Shenzhen Hospital 2 → 14. The site-wide department total moves 3,227 → 3,293.
+- The `international_department` finding moves for one hospital: Third Affiliated Hospital of Sun Yat-sen University (`no` → `yes`; a hospital news article of 2 November 2026 and a public price notice of 26 October 2026 name its 国际医疗中心 and its bilingual online consultation service). Guangdong Provincial People's Hospital stays `yes` with its department page for 协和高级医疗中心 (Concord Medical Centre) now cited. The finding set moves from 59 yes / 53 no / 26 unverified to 60 yes / 52 no / 26 unverified.
+- No other column changes: identity, grade, accreditation claim, clinician counts and record completeness are the same as v2026-12-20b.
+- Every earlier file keeps its name and its contents. A frozen snapshot is not rewritten when the catalogue grows: cite the version you read.
+
 ## v2026-12-20b — 2026-12-20
 
 - 138 hospital rows. No hospital was added or removed in this revision.
@@ -51,7 +60,7 @@ First published snapshot.
 - An empty international-department source means either that no source was recorded for the finding or that the finding itself could not be verified. The `international_department` column carries the distinction: `yes`, `no`, `unverified`.
 - No clinical outcomes, no prices and no quality rankings are in this file. Those live on their own pages with their own sources.
 
-Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-20b). ChinaMedBase, 2026-12-20. https://chinamedbase.com/data (accessed YYYY-MM-DD).
+Suggested citation: ChinaMedBase hospital dataset: Grade III-A and JCI-accredited hospitals in China (v2026-12-22). ChinaMedBase, 2026-12-22. https://chinamedbase.com/data (accessed YYYY-MM-DD).
 
 Machine-readable citation: https://chinamedbase.com/datasets/CITATION.cff
 Repository: https://github.com/Harris-Wang/chinamedbase-dataset
